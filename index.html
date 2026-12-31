@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Easy Learning helps school students explore educational materials, practice questions, quizzes and their learning progress.">
+  <meta name="theme-color" content="#163b88">
+  <title>Easy Learning | School learning and practice</title>
+  <style>
+    :root { color-scheme:light; --bg:#f7f8fc; --surface:#fff; --text:#17233b; --muted:#53627a; --blue:#163b88; --accent:#1c56b5; --line:#e0e6f0; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    a { color:var(--blue); text-underline-offset:3px; }
+    .container { width:min(100% - 36px,960px); margin:0 auto; }
+    header { border-bottom:1px solid var(--line); background:var(--surface); }
+    nav { min-height:76px; display:flex; align-items:center; justify-content:space-between; gap:22px; }
+    .brand { display:flex; align-items:center; gap:12px; font-weight:750; color:var(--text); text-decoration:none; }
+    .mark { width:40px; height:40px; display:grid; place-items:center; border-radius:12px; background:var(--blue); color:#fff; font-size:14px; letter-spacing:-.04em; }
+    .nav-links { display:flex; flex-wrap:wrap; gap:18px; align-items:center; font-size:14px; }
+    .nav-links a { text-decoration:none; }
+    .hero { padding:76px 0 56px; display:grid; grid-template-columns:1.2fr .8fr; gap:46px; align-items:center; }
+    h1 { font-size:clamp(2.9rem,7vw,4.6rem); line-height:1.02; letter-spacing:-.055em; margin:0 0 18px; }
+    .hero p { font-size:1.1rem; color:var(--muted); max-width:550px; margin:0 0 27px; }
+    .button { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:12px 20px; border-radius:10px; background:var(--blue); color:#fff; text-decoration:none; font-weight:650; }
+    .button:hover { background:var(--accent); }
+    .note { display:block; margin-top:12px; font-size:.82rem; color:var(--muted); }
+    .panel { background:var(--blue); color:#fff; padding:30px; border-radius:24px; box-shadow:0 17px 45px #163b881b; }
+    .panel h2 { font-size:1.3rem; margin:0 0 18px; }
+    .panel ul { list-style:none; padding:0; margin:0; }
+    .panel li { padding:12px 0; border-top:1px solid #ffffff36; display:flex; gap:12px; align-items:center; }
+    .panel li::before { content:"✓"; color:#cfe9ff; font-weight:800; }
+    .support { padding:30px 0 54px; }
+    .support-card { background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:26px; }
+    .support-card h2 { font-size:1.2rem; margin:0 0 8px; }
+    .support-card p { margin:0; color:var(--muted); overflow-wrap:anywhere; }
+    footer { background:var(--surface); border-top:1px solid var(--line); }
+    .footer-inner { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; align-items:center; padding:20px 0; font-size:14px; color:var(--muted); }
+    :focus-visible { outline:3px solid #f0a02a; outline-offset:4px; }
+    @media (max-width:650px) { .hero { grid-template-columns:1fr; gap:26px; padding:45px 0 25px; } nav { min-height:72px; } .nav-links { gap:10px; } .panel { padding:23px; } }
+    @media (prefers-color-scheme:dark) { :root { color-scheme:dark; --bg:#101622; --surface:#182132; --text:#edf2fb; --muted:#afbdd4; --blue:#81b0ff; --accent:#a6c7ff; --line:#2b3850; } .panel,.button,.mark { background:#224994; color:#fff; } .button:hover { background:#3262b3; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container" aria-label="Main navigation">
+      <a href="./" class="brand"><span class="mark" aria-hidden="true">EL</span>Easy Learning</a>
+      <div class="nav-links"><a href="privacy.html">Privacy Policy</a><a href="mailto:bcdoreasylearning@gmail.com">Contact</a></div>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Learn at your own pace.</h1>
+        <p>Explore school subjects, practise questions and take quizzes with Easy Learning, an educational app for students across multiple school grades.</p>
+        <a class="button" href="https://play.google.com/store/apps/details?id=com.bcdoreasylearning.neb">View on Google Play</a>
+        <small class="note">Currently in testing. Availability may depend on testing access.</small>
+      </div>
+      <aside class="panel" aria-label="Learning features">
+        <h2>Study with Easy Learning</h2>
+        <ul><li>Educational resources</li><li>Practice questions and quizzes</li><li>Learning progress tracking</li><li>Translation and pronunciation tools</li></ul>
+      </aside>
+    </section>
+    <section class="support" aria-labelledby="support-heading">
+      <div class="support-card">
+        <h2 id="support-heading">Need help?</h2>
+        <p>For app support, feedback or privacy questions, email <a href="mailto:bcdoreasylearning@gmail.com">bcdoreasylearning@gmail.com</a>.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container footer-inner"><span>© 2026 Easy Learning</span><a href="privacy.html">Privacy Policy</a></div>
+  </footer>
+</body>
+</html>
